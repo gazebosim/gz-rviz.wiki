@@ -23,7 +23,7 @@ class MessageDisplayBase : public ignition::gui::Plugin
 };
 
 template< MessageType >
-class MessageDisplay< MessageType > : public MessageDisplayBase
+class MessageDisplay: public MessageDisplayBase
 {
     // Plugin API
 };
