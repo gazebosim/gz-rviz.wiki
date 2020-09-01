@@ -1,6 +1,6 @@
-## Welcome to the ign-rviz wiki!
+### Welcome to the ign-rviz wiki!
 
-### Overview
+## Overview
 
 [RViz](http://wiki.ros.org/rviz) is a 3D visualization tool for robots using ROS.
 
@@ -9,10 +9,12 @@ Ignition RViz offers functionality similar to RViz, and is developed using [Igni
 ![demo](https://i.imgur.com/EFHpICv.gif)
 
 
-### Index
-1. Installation and Setup
-2. User Guide
+## Content
+1. [Installation and Setup](https://github.com/ignitionrobotics/ign-rviz/wiki/Installation-and-Setup)
+2. [User Guide](https://github.com/ignitionrobotics/ign-rviz/wiki/User-Guide)
 2. [Architecture](https://github.com/ignitionrobotics/ign-rviz/wiki/Architecture)
+
+## Visualization plugins
 
 As of now the following display plugins are supported in ign-rviz:
 
