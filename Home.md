@@ -12,7 +12,7 @@ Ignition RViz offers functionality similar to RViz, and is developed using [Igni
 ### Index
 1. Installation and Setup
 2. User Guide
-2. Architecture
+2. [Architecture](https://github.com/ignitionrobotics/ign-rviz/wiki/Architecture)
 
 As of now the following display plugins are supported in ign-rviz:
 
