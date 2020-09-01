@@ -9,7 +9,7 @@ Ignition RViz offers functionality similar to RViz, and is developed using [Igni
 ![demo](https://i.imgur.com/EFHpICv.gif)
 
 
-## Content
+## Contents
 1. [Installation and Setup](https://github.com/ignitionrobotics/ign-rviz/wiki/Installation-and-Setup)
 2. [User Guide](https://github.com/ignitionrobotics/ign-rviz/wiki/User-Guide)
 2. [Architecture](https://github.com/ignitionrobotics/ign-rviz/wiki/Architecture)
