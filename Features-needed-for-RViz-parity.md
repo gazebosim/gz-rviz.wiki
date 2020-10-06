@@ -35,7 +35,7 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 - Odometry
 - Pose with covariance
 - Update/create custom `Grid3D` plugin to configure grid settings and add frame locking.
-- Add color transformation to LaserScan plugin
+- Add color transformation to LaserScan visualization plugin
 
 #### Related work:
 - PointCloud and Billboard rendering support in ign-rendering. Required by 
@@ -46,7 +46,7 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
     - Map
     - Relative Humidity
     - Temprature
-- Sonar/Range sensor plugin in ign-sensors and its visualization in ign-rendering (similar to GPU ray sensor and LidarVisual).
+- [Sonar](https://github.com/ignitionrobotics/ign-sensors/issues/19)/Range sensor plugin in ign-sensors and its visualization in ign-rendering (similar to GPU ray sensor and LidarVisual).
 - Wrench sensor data visualization in ign-rendering.
 
 
@@ -59,7 +59,8 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 | Third Person Follower |                    |
 | Top Down Orthographic |                    |
 
-ign-gui `Scene3D` only supports Camera Orbit. We can either develop a custom Scene3D plugin like in ign-gazebo or create a plugin based view controller system to switch the camera controller dynamically.
+- ign-gui [`Scene3D`](https://github.com/ignitionrobotics/ign-gui/tree/main/src/plugins/scene3d) only supports [OrbitViewController](https://github.com/ignitionrobotics/ign-rendering/blob/main/src/OrbitViewController.cc). We can either develop a custom Scene3D plugin like in ign-gazebo or create a plugin based view controller system to switch the camera controller dynamically.
+- Add support for missing camera controllers to ign-rendering.
 
 ## Tools
 | Tools         |       Status       |
@@ -73,7 +74,7 @@ ign-gui `Scene3D` only supports Camera Orbit. We can either develop a custom Sce
 | Initial Pose  |                    |
 | Interact      |                    |
 
-A lot of these tools require interaction with the scene which is not available in the raw `Scene3D` plugin provided by ign-gui. We can either integrate them into Scene3D plugin or create a custom `Scene3D` plugin like GzScene3D.
+A lot of these tools require interaction with the scene which is not available in the raw `Scene3D` plugin provided by ign-gui. We can either integrate them into the [`Scene3D`]() plugin or create a custom scene plugin like [`GzScene3D`](https://github.com/ignitionrobotics/ign-gazebo/tree/main/src/gui/plugins/scene3d).
 
 ## Panels
 There are no well-defined panels in ign-rviz. The main application consists of the `Scene3D` plugin along with all the plugin config in the right split. The drawer menu allows the user to add new visualization plugins by type or by topic.
