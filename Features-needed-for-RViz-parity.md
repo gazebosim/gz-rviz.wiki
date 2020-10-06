@@ -1,0 +1,82 @@
+The following is the list of plugins/features that compare ign-rviz with RViz.
+
+## Display Plugins
+| Display Plugins      |       Status       |
+|----------------------|:------------------:|
+| Axes                 | :heavy_check_mark: |
+| Fluid Pressure       |                    |
+| Grid                 | :heavy_check_mark: |
+| Grid Cells           |                    |
+| Illuminance          |                    |
+| Image                | :heavy_check_mark: |
+| Interactive Marker   |                    |
+| Laser Scan           | :heavy_check_mark: |
+| Map                  |                    |
+| Marker               |                    |
+| Marker Array         |                    |
+| Odometry             |                    |
+| PointCloud           |                    |
+| PointCloud 2         |                    |
+| Point                | :heavy_check_mark: |
+| Polygon              | :heavy_check_mark: |
+| Pose                 | :heavy_check_mark: |
+| Pose Array           | :heavy_check_mark: |
+| Pose With Covariance |                    |
+| Range                |                    |
+| Relative Humidity    |                    |
+| Robot Model          | :heavy_check_mark: |
+| Temperature          |                    |
+| TF                   | :heavy_check_mark: |
+| Wrench               |                    |
+
+#### Display plugins that can be developed using the current API:
+- Marker
+- MarkerArray
+- Odometry
+- Pose with covariance
+- Update/create custom `Grid3D` plugin to configure grid settings and add frame locking.
+- Add color transformation to LaserScan plugin
+
+#### Related work:
+- PointCloud and Billboard rendering support in ign-rendering. Required by 
+    - PointCloud/PointCloud2
+    - Grid Cells
+    - Fluid Pressure
+    - Illuminance
+    - Map
+    - Relative Humidity
+    - Temprature
+- Sonar/Range sensor plugin in ign-sensors and its visualization in ign-rendering (similar to GPU ray sensor and LidarVisual).
+- Wrench sensor data visualization in ign-rendering.
+
+
+## View Controller
+| View controller       |       Status       |
+|-----------------------|:------------------:|
+| Orbit                 | :heavy_check_mark: |
+| XY Orbit              |                    |
+| First Person          |                    |
+| Third Person Follower |                    |
+| Top Down Orthographic |                    |
+
+ign-gui `Scene3D` only supports Camera Orbit. We can either develop a custom Scene3D plugin like in ign-gazebo or create a plugin based view controller system to switch the camera controller dynamically.
+
+## Tools
+| Tools         |       Status       |
+|---------------|:------------------:|
+| Move Camera   | :heavy_check_mark: |
+| Focus Camera  |                    |
+| Measure       |                    |
+| Select        |                    |
+| 2D Nav        |                    |
+| Publish Point |                    |
+| Initial Pose  |                    |
+| Interact      |                    |
+
+A lot of these tools require interaction with the scene which is not available in the raw `Scene3D` plugin provided by ign-gui. We can either integrate them into Scene3D plugin or create a custom `Scene3D` plugin like GzScene3D.
+
+## Panels
+There are no well-defined panels in ign-rviz. The main application consists of the `Scene3D` plugin along with all the plugin config in the right split. The drawer menu allows the user to add new visualization plugins by type or by topic.
+- Additional panels can be loaded as *floating plugins* resemble top and bottom panels in RViz. This will be similar to how `World Status` and `Transform Control` plugins are used in the ignition gazebo. 
+- Add config save and load option.
+- About section
