@@ -4,6 +4,9 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 | Display Plugins      |       Status       |
 |----------------------|:------------------:|
 | Axes                 | :heavy_check_mark: |
+| Camera               |                    |
+| Effort               |                    |
+| Depth Cloud          |                    |
 | Fluid Pressure       |                    |
 | Grid                 | :heavy_check_mark: |
 | Grid Cells           |                    |
@@ -14,6 +17,7 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 | Map                  |                    |
 | Marker               |                    |
 | Marker Array         |                    |
+| Path                 | :heavy_check_mark: |
 | Odometry             |                    |
 | PointCloud           |                    |
 | PointCloud 2         |                    |
