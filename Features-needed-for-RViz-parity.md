@@ -5,12 +5,13 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 |----------------------|:------------------:|
 | Axes                 | :heavy_check_mark: |
 | Camera               |                    |
-| Effort               |                    |
 | Depth Cloud          |                    |
+| Effort               |                    |
 | Fluid Pressure       |                    |
 | Grid                 | :heavy_check_mark: |
 | Grid Cells           |                    |
 | Illuminance          |                    |
+| IMU                  |                    |
 | Image                | :heavy_check_mark: |
 | Interactive Marker   |                    |
 | Laser Scan           | :heavy_check_mark: |
@@ -85,3 +86,14 @@ There are no well-defined panels in ign-rviz. The main application consists of t
 - Additional panels can be loaded as *floating plugins* resemble top and bottom panels in RViz. This will be similar to how `World Status` and `Transform Control` plugins are used in the ignition gazebo. 
 - Add config save and load option.
 - About section
+
+## Stretch Goals
+- [diagnostic_msgs/msg/DiagnosticStatus](https://github.com/ros2/common_interfaces/blob/master/diagnostic_msgs/msg/DiagnosticStatus.msg) Diagnostic panel to show info above a warning to user
+- [sensor_msgs/msg/BatteryState](https://github.com/ros2/common_interfaces/blob/master/sensor_msgs/msg/BatteryState.msg) battery status
+- [sensor_msgs/msg/NavSatFix](https://github.com/ros2/common_interfaces/blob/master/sensor_msgs/msg/NavSatFix.msg) GPS
+- Radar data visualization on completion of the standardization of [radar_msgs](https://github.com/ros-perception/radar_msgs)
+- Particle filter
+- RawTopicData: This plugin is basically is a GUI tool for displaying ros2 topic echo /topic. This was an interesting feature in webviz. The only thing to figure out here is how to get the message type during runtime in C++. This can be easily done in python.
+- Plotting: This will be similar to [facontidavide/PlotJuggler](https://github.com/facontidavide/PlotJuggler). Developed using ign-gui transport plotting.
+- RobotSteering/Teleop plugin: This will be similar to rqt robot steering but the user can switch between slider and joystick to publish command velocities.
+
