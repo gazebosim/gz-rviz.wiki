@@ -93,7 +93,7 @@ There are no well-defined panels in ign-rviz. The main application consists of t
 - [sensor_msgs/msg/NavSatFix](https://github.com/ros2/common_interfaces/blob/master/sensor_msgs/msg/NavSatFix.msg) GPS
 - Radar data visualization on completion of the standardization of [radar_msgs](https://github.com/ros-perception/radar_msgs)
 - Particle filter
-- RawTopicData: This plugin is basically is a GUI tool for displaying ros2 topic echo /topic inspired by webviz.
+- RawTopicData: This plugin is basically is a GUI tool for displaying message data (like `ros2 topic echo /topic`), inspired by webviz.
 - Plotting: This will be similar to [facontidavide/PlotJuggler](https://github.com/facontidavide/PlotJuggler). Developed using ign-gui transport plotting.
 - RobotSteering/Teleop plugin: This will be similar to rqt robot steering but the user can switch between slider and joystick to publish command velocities.
 
