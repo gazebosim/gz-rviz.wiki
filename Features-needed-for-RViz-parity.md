@@ -16,8 +16,8 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 | Interactive Marker   |                    |
 | Laser Scan           | :heavy_check_mark: |
 | Map                  |                    |
-| Marker               |                    |
-| Marker Array         |                    |
+| Marker               | :heavy_check_mark: |
+| Marker Array         | :heavy_check_mark: |
 | Path                 | :heavy_check_mark: |
 | Odometry             |                    |
 | PointCloud           |                    |
@@ -35,8 +35,7 @@ The following is the list of plugins/features that compare ign-rviz with RViz.
 | Wrench               |                    |
 
 #### Display plugins that can be developed using the current API:
-- Marker
-- MarkerArray
+- Add namespace, frame locking, and lifetime support for Markers
 - Odometry
 - Pose with covariance
 - Update/create custom `Grid3D` plugin to configure grid settings and add frame locking.
